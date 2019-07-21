@@ -1,3 +1,4 @@
+## IIS Installation
 1. Download the stable release from Github
 2. Install Composer from GetComposer.org
 3. Place ZIP file into wwwroot and extract it.
@@ -9,3 +10,7 @@
 9. All done!
 
 When using this in a production environment, disable debug in the .env file, as this will disable the debugging screen, and hide your mysql details.
+
+## Creating a Theme
+To create a new theme, open a command prompt, cd to the folder, run theme:create **namehere**
+This will create two new folders, one in the public folder, and one in the resources > views folder.
